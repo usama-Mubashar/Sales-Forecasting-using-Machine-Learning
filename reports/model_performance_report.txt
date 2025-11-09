@@ -1,0 +1,8 @@
+Model Performance Report
+------------------------
+Mean Squared Error (MSE): 167050300.14
+Root Mean Squared Error (RMSE): 12924.79
+Mean Absolute Error (MAE): 10526.10
+Model: ARIMA (AutoRegressive Integrated Moving Average)
+Forecast Horizon: 12 Months
+Dataset Used: Monthly Aggregated Sales Data
